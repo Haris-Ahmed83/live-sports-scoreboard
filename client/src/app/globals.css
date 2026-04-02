@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-300 text-gray-100 antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-dark-300;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-600;
+  }
+}
+
+/*
+ * ===========================================
+ * REQUIREMENTS & STEPS TO RUN
+ * ===========================================
+ * Global CSS with Tailwind directives and custom scrollbar.
+ * Dependencies: tailwindcss
+ * To run: Imported in src/app/layout.tsx
+ */
